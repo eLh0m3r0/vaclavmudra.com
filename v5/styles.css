@@ -229,6 +229,9 @@ a:focus-visible, button:focus-visible {
   transition: background-size 240ms var(--ease-out), color 160ms ease;
 }
 .nav__list a:hover { color: var(--ink); background-size: 100% 2px; }
+/* dotyková plocha 44 px na výšku, vzhled beze změny */
+.nav__list a { position: relative; }
+.nav__list a::after { content: ""; position: absolute; inset: -14px -5px; }
 
 .lang {
   display: inline-flex;
@@ -269,6 +272,21 @@ a:focus-visible, button:focus-visible {
   }
 }
 
+/* telefon: celá lišta i s přepínačem jazyka se vejde do šířky */
+@media (max-width: 440px) {
+  .site-header__inner { gap: 10px; }
+  .wordmark { font-size: 12px; letter-spacing: 0.06em; }
+  .wordmark .ast { display: none; }
+  .nav { gap: 10px; }
+  .nav__list { gap: 12px; }
+  .nav__list a { letter-spacing: 0.05em; }
+  .lang { gap: 0; }
+}
+/* pod 390 px se oba odkazy nevejdou: zůstává Kontakt, cíl stránky */
+@media (max-width: 389px) {
+  .nav__list li:nth-child(3) { display: none; }
+}
+
 /* ---------- Hero ---------- */
 
 .hero {
@@ -298,7 +316,7 @@ a:focus-visible, button:focus-visible {
   align-items: center;
 }
 @media (max-width: 920px) {
-  .hero__grid { grid-template-columns: 1fr; }
+  .hero__grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 .hero__name {
@@ -331,6 +349,12 @@ a:focus-visible, button:focus-visible {
   /* Na ≤390 px se „Solution Architect" lámal na dva řádky a acidové
      zvýraznění se roztrhlo na dva kusy. Je to Brand Commitment string. */
   white-space: nowrap;
+}
+@media (max-width: 440px) {
+  /* role se zalomí celá pod sebe; mezery a hvězdička mezi nimi odpadnou */
+  .hero__role { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0; }
+  .hero__role .hl { font-size: 13px; }
+  .hero__role .ast { display: none; }
 }
 .hero__lede {
   margin-top: 18px;
@@ -439,6 +463,7 @@ a:focus-visible, button:focus-visible {
   flex-shrink: 0;
 }
 .section-head h2 {
+  text-wrap: balance;
   font-family: var(--font-display);
   font-weight: 620;
   font-stretch: 108%;
@@ -638,6 +663,7 @@ a:focus-visible, button:focus-visible {
 
 @media (max-width: 720px) {
   .deck__card { min-height: 70vh; }
+  .deck__foot { flex-wrap: wrap; } /* dlouhé adresy (github.com/…) jdou na vlastní řádek */
 }
 
 /* ---------- 04 O mně ---------- */

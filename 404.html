@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>404 — Václav Mudra</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#070a12" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/archivo-normal-100-900-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<canvas class="field" aria-hidden="true" data-field></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="wordmark" href="/"><i aria-hidden="true"></i>Václav Mudra</a>
+    <div class="lang" role="group" aria-label="Jazyk / Language">
+      <a href="/" lang="cs" hreflang="cs">CS</a>
+      <a href="/en/" lang="en" hreflang="en">EN</a>
+    </div>
+  </div>
+</header>
+
+<main id="obsah">
+  <section class="hero" aria-labelledby="nf-title">
+    <div class="container">
+      <h1 class="hero__name" id="nf-title" data-name data-kin>
+        <span class="line"><span style="--l:0">404</span></span>
+      </h1>
+      <div class="hero__foot">
+        <div data-calm>
+          <p class="hero__lede">Tahle stránka tu není. Možná&nbsp;se přestěhovala.</p>
+          <p class="hero__actions"><a class="link" href="/">Na úvod</a></p>
+        </div>
+        <div data-calm lang="en">
+          <p class="hero__lede">This page isn’t here. It may have moved.</p>
+          <p class="hero__actions"><a class="link" href="/en/">Go to the homepage</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="/kinetic-lite.js" defer></script>
+</body>
+</html>

@@ -30,6 +30,7 @@ project set.
 /
 ├── index.html            # CS (root, primary) — v6b
 ├── en/index.html         # EN
+├── 404.html              # Not-found page (CS + EN), absolute asset paths
 ├── styles.css            # Shared CSS
 ├── main.js               # Shader field, reveals, bands, carousel, spotlights (no libs)
 ├── kinetic-lite.js       # Kinetic headings ([data-kin])
@@ -38,9 +39,9 @@ project set.
 ├── v5/                   # v5.1 archive
 ├── old/                  # v4 archive
 ├── preview/              # Working previews of redesign variants (not published)
-├── fonts/                # Self-hosted woff2 (Archivo; v4/v5 also Instrument Sans, Spline Sans Mono)
+├── fonts/                # Self-hosted woff2 (Archivo; v5 also Instrument Sans, Spline Sans Mono; v4 JetBrains Mono)
 ├── assets/
-│   ├── previews/         # Product homepages, 1440×900 captures (1440w + 800w webp)
+│   ├── previews/         # Product homepages, 1440×900 dark-scheme captures (1440w + 800w webp; `-en` where the product has an English UI; vTerminal is the app window)
 │   ├── photo-dog-720.webp    # + photo-dog-1048.webp for 2x screens (archives use the .jpeg)
 │   ├── og-image.jpg      # 1200×630 social preview (CS), og-image-en.jpg (EN)
 │   ├── favicon.svg

@@ -336,7 +336,7 @@ Order: hero, two marquee bands, 01 skills list, 02 two sector cards (1fr 1fr, st
 
 The project section pins (sticky, 100vh) and translates its track horizontally with vertical scroll only on fine pointers with viewport at least 900x560 and no reduced motion; otherwise it is a native horizontal scroll-snap carousel (cards min(84vw, 640px)) with a "scroll sideways" hint. The pinned track starts aligned to the container edge and ends with 18vw trailing space, built as a real flex item (`::after`) so it counts into the scroll travel and the last card can reach the centre.
 
-Breakpoints: 900px (hero foot, about, card info to one column; scroll cue hidden; pin gate), 860px (nav keeps only Projects and Contact; skills to 36px numeral column; sectors stack; 44px language targets), 760px (section head stacks), 520px (display sizes switch to vw), 440px (wordmark dot hidden, tighter header gaps), 389px (nav keeps only Contact, the page's goal).
+Breakpoints: 900px (hero foot, about, card info to one column; scroll cue hidden; pin gate), 860px (nav keeps only Projects and Contact; skills to 36px numeral column; sectors stack; 44px language targets), 760px (section head stacks), 520px (display sizes switch to vw), 680–900px portrait tablets (facts beside the photo), 521–900px portrait (hero name at 23vw), 440px (wordmark dot hidden, tighter header gaps, 40px wide language targets), 389px (nav keeps only Contact, the page's goal).
 
 ## Elevation & Depth
 
@@ -362,6 +362,7 @@ Soft containers, hard lines. Windows, photo and sector cards use generous radii 
 - **Header:** fixed, 68px, transparent at top; after 10px of scroll takes header-scrim. Hides (translateY(-100%), 300ms) when scrolling down past 70% of the viewport, returns on any upward scroll and whenever keyboard focus is inside it.
 - **Wordmark:** 17px / 500 / 112% with an 8px ember light dot.
 - **Links:** label size, bone-secondary, to bone on hover and when their section is current (IntersectionObserver, middle 5% band of the viewport).
+- **Touch area:** nav links carry an invisible `::after` 14px above and below, so the target is about 44px tall without changing the look.
 - **Language toggle:** pill links 40x32px (44x44px under 860px); active is inverted (bone fill, night text).
 
 ### Text links
@@ -369,6 +370,7 @@ Soft containers, hard lines. Windows, photo and sector cards use generous radii 
 
 ### Hero
 - Name lines rise from behind a mask (1500ms, translateY 108% with 6deg skew and wdth 62% to rest), staggered 130ms after a 200ms delay. The foot starts at 300ms: it fades in over 450ms and rises 18px over 900ms (it is the largest text above the fold, so it must not wait for the whole choreography). On scroll the name narrows (115% to 70%), lifts 60px and fades to 10%.
+- The hero container is always `width: 100%`, so the name shares the left axis with the wordmark and the section indexes; without it the flex item shrinks to its content and centers.
 - Scroll cue: 1px x 54px line with a travelling highlight.
 
 ### Marquee bands

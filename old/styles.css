@@ -25,6 +25,22 @@
 }
 */
 
+/* JetBrains Mono (jméno v hero) ze stejné domény: žádné externí požadavky */
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrains-mono-normal-400-700-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrains-mono-normal-400-700-latin-ext.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
 :root {
   /* Surfaces */
   --bg: #07080a;
@@ -37,7 +53,7 @@
   --text-primary: #f9f9f9;
   --text-secondary: #cecece;
   --text-tertiary: #9c9c9d;
-  --text-muted: #6a6b6c;
+  --text-muted: #85868a; /* 5.5:1 na --bg */
   --text-disabled: #434345;
 
   /* Borders */
@@ -901,3 +917,6 @@ section:first-of-type { border-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* odkazy v patičce musí být poznat i jinak než barvou */
+.u-link { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }

@@ -768,7 +768,7 @@
       "kind": "custom",
       "refersTo": "work-hud",
       "description": "Pinned-carousel progress: current index, moonlight-to-ember bar on a hairline track, current project name.",
-      "html": "<div class=\"ds-hud\"><span class=\"ds-count\">03 / 06</span><span class=\"ds-track\"><i></i></span><span>Assoluto</span></div>",
+      "html": "<div class=\"ds-hud\"><span class=\"ds-count\">02 / 07</span><span class=\"ds-track\"><i></i></span><span>Assoluto</span></div>",
       "css": ":host{--bg:#070a12;--text:#edeae4;--text-2:#b4b8c4;--text-3:#858b9b;--line:rgba(237,234,228,.10);--line-2:rgba(237,234,228,.22);--warm:#ffb877;--cool:#8fb8ff;--live:#8be0b0;--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-quint:cubic-bezier(0.22,1,0.36,1);--f:\"Archivo\",system-ui,-apple-system,\"Segoe UI\",sans-serif} .ds-hud{display:flex;align-items:center;gap:20px;padding:24px;background:var(--bg);font-family: var(--f);font-size:15px;color:var(--text-3)} .ds-count{min-width:5ch;color:var(--text)} .ds-track{flex:1;height:1px;background:var(--line-2);position:relative;overflow:hidden} .ds-track i{position:absolute;inset:0;background:linear-gradient(90deg,var(--cool),var(--warm));transform-origin:left;transform:scaleX(.45);transition:transform 600ms var(--ease-quint)} .ds-hud:hover .ds-track i{transform:scaleX(.8)}"
     },
     {

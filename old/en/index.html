@@ -18,9 +18,7 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" />
+  <link rel="preload" href="../../fonts/jetbrains-mono-normal-400-700-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../styles.css" />
 
   <script type="application/ld+json">
@@ -48,7 +46,7 @@
 
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="brand" href="#top" aria-label="Václav Mudra">
+    <a class="brand" href="#top">
       <span class="brand__mark" aria-hidden="true">VM</span>
       <span class="brand__name">Václav Mudra</span>
     </a>
@@ -182,32 +180,17 @@
       </header>
 
       <div class="projects">
-        <article class="project tone-purple">
+        <article class="project tone-green">
           <div class="project__head">
-            <span class="project__name">Trailmap</span>
+            <span class="project__name">Docházka.net</span>
             <span class="status is-live">Live</span>
           </div>
-          <p class="project__desc">Roadmaps for Azure Boards that draw themselves. An Azure DevOps extension that lays epics, features and sprints out on an interactive timeline, computed live from child work items, so it never goes stale.</p>
-          <span class="project__tag">Azure&nbsp;DevOps&nbsp;·&nbsp;SaaS</span>
+          <p class="project__desc">Attendance tracking for Czech SMEs. People clock in on a tablet with a QR code, on their phone, or through a Jablotron alarm.</p>
+          <span class="project__tag">SaaS</span>
           <div class="project__foot">
-            <span class="project__url">trailmap.fyi</span>
-            <a class="project__more" href="https://marketplace.visualstudio.com/items?itemName=VaclavMudra.trailmap" target="_blank" rel="noopener">Marketplace&nbsp;↗</a>
+            <span class="project__url">dochazka.net</span>
           </div>
-          <a class="cover" href="https://trailmap.fyi" target="_blank" rel="noopener" aria-label="Trailmap — trailmap.fyi"></a>
-        </article>
-
-        <article class="project tone-red">
-          <div class="project__head">
-            <span class="project__name">DB Mastermind</span>
-            <span class="status is-live">Live</span>
-          </div>
-          <p class="project__desc">A desktop database client with AI that understands your data. ER diagrams, a schema designer that writes the migrations, SQL over CSV and Parquet, an MCP server for agents. PostgreSQL, SQL Server, Oracle and more. Free, MIT licensed.</p>
-          <span class="project__tag">Desktop&nbsp;·&nbsp;Open source&nbsp;·&nbsp;AI</span>
-          <div class="project__foot">
-            <span class="project__url">dbmastermind.app</span>
-            <a class="project__more" href="https://github.com/eLh0m3r0/db-mastermind" target="_blank" rel="noopener">GitHub&nbsp;↗</a>
-          </div>
-          <a class="cover" href="https://dbmastermind.app" target="_blank" rel="noopener" aria-label="DB Mastermind — dbmastermind.app"></a>
+          <a class="cover" href="https://dochazka.net" target="_blank" rel="noopener" aria-label="Docházka.net — dochazka.net"></a>
         </article>
 
         <article class="project tone-blue">
@@ -224,17 +207,45 @@
           <a class="cover" href="https://assoluto.eu" target="_blank" rel="noopener" aria-label="Assoluto — assoluto.eu"></a>
         </article>
 
-        <article class="project tone-green">
+        <article class="project tone-red">
           <div class="project__head">
-            <span class="project__name">Docházka.net</span>
+            <span class="project__name">DB Mastermind</span>
             <span class="status is-live">Live</span>
           </div>
-          <p class="project__desc">Attendance tracking for Czech SMEs. A Jablotron alarm as the time clock — or just a browser.</p>
-          <span class="project__tag">SaaS</span>
+          <p class="project__desc">A desktop database client with AI that understands your data. ER diagrams, a schema designer that writes the migrations, SQL over CSV and Parquet, an MCP server for agents. PostgreSQL, SQL Server, Oracle and more. Free, MIT licensed.</p>
+          <span class="project__tag">Desktop&nbsp;·&nbsp;Open source&nbsp;·&nbsp;AI</span>
           <div class="project__foot">
-            <span class="project__url">dochazka.net</span>
+            <span class="project__url">dbmastermind.app</span>
+            <a class="project__more" href="https://github.com/eLh0m3r0/db-mastermind" target="_blank" rel="noopener">GitHub&nbsp;↗</a>
           </div>
-          <a class="cover" href="https://dochazka.net" target="_blank" rel="noopener" aria-label="Docházka.net — dochazka.net"></a>
+          <a class="cover" href="https://dbmastermind.app" target="_blank" rel="noopener" aria-label="DB Mastermind — dbmastermind.app"></a>
+        </article>
+
+        <article class="project tone-purple">
+          <div class="project__head">
+            <span class="project__name">Trailmap</span>
+            <span class="status is-live">Live</span>
+          </div>
+          <p class="project__desc">Roadmaps for Azure Boards that draw themselves. An Azure DevOps extension that lays epics, features and sprints out on an interactive timeline, computed live from child work items, so it never goes stale.</p>
+          <span class="project__tag">Azure&nbsp;DevOps&nbsp;·&nbsp;SaaS</span>
+          <div class="project__foot">
+            <span class="project__url">trailmap.fyi</span>
+            <a class="project__more" href="https://marketplace.visualstudio.com/items?itemName=VaclavMudra.trailmap" target="_blank" rel="noopener">Marketplace&nbsp;↗</a>
+          </div>
+          <a class="cover" href="https://trailmap.fyi" target="_blank" rel="noopener" aria-label="Trailmap — trailmap.fyi"></a>
+        </article>
+
+        <article class="project tone-blue">
+          <div class="project__head">
+            <span class="project__name">vTerminal</span>
+            <span class="status is-live">Live</span>
+          </div>
+          <p class="project__desc">A macOS terminal for many projects and AI agents side by side. Sessions outlive a closed window or a crash, and you see which agent is waiting for input. No network connections of its own. Free, MIT licensed.</p>
+          <span class="project__tag">macOS&nbsp;·&nbsp;Open source</span>
+          <div class="project__foot">
+            <span class="project__url">github.com/eLh0m3r0/vTerminal</span>
+          </div>
+          <a class="cover" href="https://github.com/eLh0m3r0/vTerminal" target="_blank" rel="noopener" aria-label="vTerminal — github.com/eLh0m3r0/vTerminal"></a>
         </article>
 
         <article class="project tone-yellow">
@@ -242,7 +253,7 @@
             <span class="project__name">Geodaily</span>
             <span class="status is-live">Live</span>
           </div>
-          <p class="project__desc">AI-generated daily geopolitical briefing. 60+ sources across 14 perspectives, showing how each part of the world covers the same story. Every source linked, state media labelled.</p>
+          <p class="project__desc">AI-generated daily geopolitical briefing. 80+ sources across 15 perspectives, showing how each part of the world covers the same story. Every source linked, state media labelled.</p>
           <span class="project__tag">Newsletter&nbsp;·&nbsp;AI</span>
           <div class="project__foot">
             <span class="project__url">elh0m3r0.github.io/geodaily</span>
@@ -369,7 +380,7 @@
 <footer class="site-footer">
   <div class="container site-footer__inner">
     <span>© 2026 Václav Mudra</span>
-    <span>Archived v4. Built static. No trackers. Site versions: <span aria-current="page">v4</span>, <a class="u-link" href="/v5/en/">v5</a>, <a class="u-link" href="/v6a/en/">v6a</a>, <a class="u-link" href="/en/">v6b</a> · <a href="/old/" lang="cs" hreflang="cs">Česká verze</a></span>
+    <span>Archived v4. Built static. No trackers. Site versions: <span aria-current="page">v4</span>, <a class="u-link" href="/v5/en/">v5</a>, <a class="u-link" href="/v6a/en/">v6a</a>, <a class="u-link" href="/en/">v6b</a> · <a class="u-link" href="/old/" lang="cs" hreflang="cs">Česká verze</a></span>
   </div>
 </footer>
 

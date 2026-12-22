@@ -38,8 +38,8 @@ It is a well-made personal page belonging to someone who builds things.
 
 ## Positioning
 
-**Shipped products as proof.** Trailmap, DB Mastermind, Assoluto, Dochazka.net,
-Geodaily and DissConnect are running things anyone can open — not claims on a slide. A
+**Shipped products as proof.** Dochazka.net, Assoluto, DB Mastermind, Trailmap,
+vTerminal, Geodaily and DissConnect are running things anyone can open — not claims on a slide. A
 neighboring Czech IT consultant can describe the same competencies; almost none
 can hand over live URLs to products they built and operate themselves.
 
@@ -134,13 +134,16 @@ keep visible without turning either into the headline:
   extension on the Visual Studio Marketplace), `dbmastermind.app` (MIT desktop
   DB client, `github.com/eLh0m3r0/db-mastermind`), `assoluto.eu`,
   `dochazka.net`, `elh0m3r0.github.io/geodaily` (newsletter also on
-  `buttondown.com/geodaily`), `dissconnect.lol`. Genesis Factory was dropped
+  `buttondown.com/geodaily`), `dissconnect.lol`, and vTerminal (MIT macOS
+  terminal, `github.com/eLh0m3r0/vTerminal`, no website of its own). Order on
+  the page since December 2026: products for SMEs first (Docházka, Assoluto),
+  then developer tools, then side projects. Genesis Factory was dropped
   from the site in v6 (WIP repo, weaker than the shipped products).
 - **Photograph** — `assets/photo-dog-720.webp` / `photo-dog-1048.webp` (original `assets/photo-dog.jpeg`):
   Václav outdoors in a forest with Kvido, his Boston terrier. Personal and
   informal by intent; explicitly not a corporate headshot, never a circle crop.
 - **Social preview** — `assets/og-image.jpg` / `og-image-en.jpg` (1200×630, v6b hero), `assets/favicon.svg` (VM monogram with the ember dot), `assets/apple-touch-icon.png`.
-- **Project previews** — `assets/previews/*-1440.webp` / `-800.webp`: homepages captured at an identical 1440×900 viewport (Docházka at 1920×1200 scaled 0.75).
+- **Project previews** — `assets/previews/*-1440.webp` / `-800.webp`: homepages captured at an identical 1440×900 viewport in the dark colour scheme, cookie bars dismissed; vTerminal shows the app window. `assoluto-en-*` and `vterminal-en-*` serve the EN pages.
 - **Verifiable credentials** — Ing. in Project Management within the Systems
   Engineering & Informatics program (2017–2019, thesis: agile project
   management methods in audit engagements); Bc. in Systems Engineering
